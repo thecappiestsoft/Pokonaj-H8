@@ -1,5 +1,7 @@
 # Pokonaj H8 – struktura projektu
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [Pokonaj H8 na CappySoft.pl](https://cappysoft.pl/2026/11/24/pokonaj-h8/)
+
 Aplikacja działa bez serwera i bez kroku budowania: wystarczy otworzyć `index.html`
 w przeglądarce (również z `file://`). Nie używa modułów ES – wszystkie pliki JS
 rejestrują się w globalnej przestrzeni nazw `window.PH8` (patrz `js/core/namespace.js`).
