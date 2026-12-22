@@ -30,3 +30,4 @@ body.is-guest > :not(#guest):not(script):not(.toast-region):not(#modal-root) { d
 .guest__foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; color: var(--c-muted); }
 .guest__foot a { color: inherit; }
 @media (max-width: 560px) { .room-bar__row { flex-wrap: wrap; } .room-bar__row strong { min-width: 0; } .room-bar__track { flex-basis: 55%; } }
+@media (max-width: 720px) { .app-toggles:has(.room-chip) { flex-wrap: wrap; justify-content: flex-end; min-width: 0; } }
