@@ -40,6 +40,8 @@ rejestrują się w globalnej przestrzeni nazw `window.PH8` (patrz `js/core/names
 | Tryb nauczyciela | `js/teacher/TeacherMode.js` |
 | Logika konkretnej gry | `js/games/<gra>/<gra>.js` |
 | Punkt startowy aplikacji | `js/app.js` |
+| Pokój klasowy: co i jak głosuje klasa | `js/core/RoomManager.js`, `css/room.css` |
+| Połączenie telefonów z komputerem | `js/kapi-room.js` (kopia modułu KapiRoom, nie zmieniać tutaj) |
 
 ## Gry: logika ↔ treść
 
@@ -55,3 +57,21 @@ rejestrują się w globalnej przestrzeni nazw `window.PH8` (patrz `js/core/names
 
 Kod jest 1:1 z wersji jednoplikowej `pokonaj-h8-single.html` – zmieniono tylko sposób
 dołączania plików (`<link>` / `<script src>` zamiast kodu inline).
+
+## Pokój klasowy (dodatek)
+
+Prowadzący otwiera pokój („Klasa z telefonami”), klasa dołącza kodem albo QR i anonimowo odpowiada na pytania z gry. Wynik pokazuje prowadzący, a odpowiedź w grze klasa wybiera po rozmowie. Bez pokoju wszystkie gry działają tak jak wcześniej, także offline.
+
+| Gra | Pokój | Dlaczego |
+|---|---|---|
+| Hejt Detector | tak | każdy klasyfikuje sam, zanim usłyszy innych |
+| Social Media Challenge | tak | szczera odpowiedź na pytanie o własne zachowanie bez podnoszenia ręki |
+| Twoja Decyzja | tak | jak wyżej; klasa rozmawia o powodach |
+| Bitwa na Argumenty | tylko teza | głos przed debatą i po niej; drużyn i mówców nikt nie ocenia głosowaniem |
+| Detektywi Internetu | nie | sedno to wspólne ustalanie faktów przy jednym ekranie |
+| Escape Room | nie | współpraca drużyny, telefony by ją rozbiły |
+| Misja: STOP HATE | nie | zadania twórcze i rozmowa, nie wybór odpowiedzi |
+
+Zasady: uczniowie niczego nie piszą; nikt nie widzi, kto jak zagłosował; wynik jest widoczny od 5 głosów; w pytaniach o zachowanie i poglądy grupy mniejsze niż 3 osoby są ukryte, a reszta zaokrąglona do 5%. Pokój wymaga internetu i otwartej karty prowadzącego. Serwery pośredniczące nie widzą treści, widzą adresy IP.
+
+Testy: `node tools/room-test.js` (potrzebny Chrome albo Edge).

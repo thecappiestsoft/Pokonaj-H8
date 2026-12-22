@@ -154,8 +154,13 @@
         console.error('[GameManager] Nie udało się uruchomić modułu:', err && err.message);
         this.showError();
       }
+      if (!cur.errored) C.RoomManager.attach(cur);
       window.scrollTo(0, 0);
     },
+
+    /** Czas stoi, gdy klasa głosuje z telefonów (RoomManager). */
+    holdTimers() { if (this.isActive() && !cur.paused) cur.timers.forEach((tm) => tm.pause()); },
+    releaseTimers() { if (this.isActive() && !cur.paused) cur.timers.forEach((tm) => tm.resume()); },
 
     renderBar() {
       if (!cur || cur.finished) return;
@@ -334,6 +339,7 @@
 
     destroy() {
       if (!cur) return;
+      C.RoomManager.detach();
       cur.timers.forEach((tm) => tm.stop());
       if (cur.pauseModal) { cur.pauseModal.close(true); cur.pauseModal = null; }
       try { if (cur.module && cur.module.destroy) cur.module.destroy(); } catch (e) { /* noop */ }

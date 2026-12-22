@@ -62,6 +62,9 @@
         '<div class="callout callout--safe">' + icon('shieldCheck') + '<div><strong>' + esc(t('teacher.safeTitle')) + '</strong>' +
           '<p>' + esc(t('teacher.safeBody')) + '</p></div></div>' +
 
+        '<div class="callout callout--info mt">' + icon('phone') + '<div><strong>' + esc(t('room.title')) + '</strong><p>' + esc(t('room.teacherLead')) + '</p>' +
+          '<p class="mt"><button type="button" class="btn btn--secondary" data-nav="room">' + icon('arrowRight') + esc(t('room.go')) + '</button></p></div></div>' +
+
         '<div class="grid-2 mt">' +
           '<section class="panel"><h2>' + icon('play') + esc(t('teacher.quick')) + '</h2>' +
             '<div class="quick-list">' + games.map((g) => {

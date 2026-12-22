@@ -38,6 +38,7 @@
             '<span class="chip">' + icon('shield') + esc(t('splash.chip3')) + '</span>' +
           '</div>' +
           '<button type="button" class="btn btn--primary btn--lg" data-nav="menu">' + icon('play') + esc(t('splash.start')) + '</button>' +
+          '<button type="button" class="btn btn--ghost" data-nav="room">' + icon('phone') + esc(t('room.splash')) + '</button>' +
         '</section>';
     },
 

@@ -48,6 +48,7 @@
         setTimeout(() => C.UIManager.toast(t('session.interrupted', { name: L(PH8.data.games[last.gameId].name) }), 'info', 8000), 900);
       }
       this.go('splash', null, { force: true });
+      C.RoomManager.boot();
     },
 
     onDocClick(e) {
@@ -135,6 +136,7 @@
       document.querySelector('.skip-link').textContent = t('nav.skip');
       this.renderChats();
       this.updateHeader();
+      C.RoomManager.header();
     },
 
     updateHeader() {
@@ -191,7 +193,7 @@
         '<p class="chats__head">' + esc(t('chats.games')) + '</p>' +
         '<ul class="chats__list">' + games + '</ul>' +
         '<p class="chats__head">' + esc(t('chats.tools')) + '</p>' +
-        '<ul class="chats__list">' + tool('teacher', 'presentation', 'nav.teacher') + tool('achievements', 'trophy', 'nav.achievements') +
+        '<ul class="chats__list">' + tool('teacher', 'presentation', 'nav.teacher') + tool('room', 'phone', 'room.kicker') + tool('achievements', 'trophy', 'nav.achievements') +
           tool('settings', 'sliders', 'nav.settings') + tool('help', 'lifebuoy', 'nav.help') + '</ul>';
     },
 
