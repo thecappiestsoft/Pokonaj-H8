@@ -1,7 +1,7 @@
 /* RoomManager – pokój klasowy (dodatek): uczniowie głosują z telefonów, klasa widzi wynik i rozmawia.
    Zasady: głosy są anonimowe, uczniowie wybierają tylko gotowe odpowiedzi (nic nie piszą), wynik pokazuje
    prowadzący, a decyzję w grze nadal podejmuje klasa po rozmowie. Bez pokoju aplikacja działa jak dotąd.
-   Połączeniem zajmuje się js/kapi-room.js – nie zmieniaj tego pliku tutaj, tylko w repozytorium KapiRoom. */
+   Połączeniem zajmuje się js/kapi-room.js – nie zmieniaj tego pliku tutaj, tylko w repozytorium CappyRoom. */
 (function (PH8) {
   'use strict';
   const { esc } = PH8.util;
@@ -9,7 +9,7 @@
   const t = (k, p) => PH8.t(k, p);
   const L = (v) => PH8.L(v);
   const icon = (n) => PH8.icon(n);
-  const KR = window.KapiRoom;
+  const KR = window.CappyRoom;
   const MIN_VOTES = 5;  // mniej głosów = brak wyniku
   const FEW = 3;        // w pytaniach o postawy nie pokazujemy grup mniejszych niż 3 osoby
 

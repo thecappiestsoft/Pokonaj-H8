@@ -41,7 +41,7 @@ rejestrują się w globalnej przestrzeni nazw `window.PH8` (patrz `js/core/names
 | Logika konkretnej gry | `js/games/<gra>/<gra>.js` |
 | Punkt startowy aplikacji | `js/app.js` |
 | Pokój klasowy: co i jak głosuje klasa | `js/core/RoomManager.js`, `css/room.css` |
-| Połączenie telefonów z komputerem | `js/kapi-room.js` (kopia modułu KapiRoom, nie zmieniać tutaj) |
+| Połączenie telefonów z komputerem | `js/kapi-room.js` (kopia modułu CappyRoom, nie zmieniać tutaj) |
 
 ## Gry: logika ↔ treść
 
