@@ -75,3 +75,9 @@ Prowadzący otwiera pokój („Klasa z telefonami”), klasa dołącza kodem alb
 Zasady: uczniowie niczego nie piszą; nikt nie widzi, kto jak zagłosował; wynik jest widoczny od 5 głosów; w pytaniach o zachowanie i poglądy grupy mniejsze niż 3 osoby są ukryte, a reszta zaokrąglona do 5%. Pokój wymaga internetu i otwartej karty prowadzącego. Serwery pośredniczące nie widzą treści, widzą adresy IP.
 
 Testy: `node tools/room-test.js` (potrzebny Chrome albo Edge).
+
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/Pokonaj-H8/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
